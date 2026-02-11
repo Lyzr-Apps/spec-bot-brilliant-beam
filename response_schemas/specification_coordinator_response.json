@@ -1,0 +1,50 @@
+{
+  "agent_name": "Specification Coordinator",
+  "agent_id": "698cc46117e9bd9a1c8a61b1",
+  "agent_purpose": "Manager agent that orchestrates Input Collector, Requirements Extractor, and Document Generator",
+  "description": "Test Specification Coordinator with feedback-to-spec workflow",
+  "response_schema": {
+    "result": {
+      "workflow_status": "string",
+      "messages_collected": "number",
+      "requirements_extracted": "number",
+      "document_generated": "boolean",
+      "specification_summary": "string",
+      "next_steps": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "workflow_status": "failed",
+      "messages_collected": 0,
+      "requirements_extracted": 0,
+      "document_generated": false,
+      "specification_summary": "Unable to complete the workflow. No feature request messages could be collected from Slack channels or Gmail threads because the necessary accounts are not connected. As a result, no requirements were extracted and a specification document could not be generated.",
+      "next_steps": [
+        "Connect the relevant Slack and Gmail accounts to enable message collection.",
+        "Resubmit the request once communication channels are integrated.",
+        "Alternatively, provide feature requirements or user stories directly to proceed with specification generation."
+      ]
+    }
+  },
+  "actual_test_response": {
+    "result": {
+      "workflow_status": "failed",
+      "messages_collected": 0,
+      "requirements_extracted": 0,
+      "document_generated": false,
+      "specification_summary": "Unable to complete the workflow. No feature request messages could be collected from Slack channels or Gmail threads because the necessary accounts are not connected. As a result, no requirements were extracted and a specification document could not be generated.",
+      "next_steps": [
+        "Connect the relevant Slack and Gmail accounts to enable message collection.",
+        "Resubmit the request once communication channels are integrated.",
+        "Alternatively, provide feature requirements or user stories directly to proceed with specification generation."
+      ]
+    }
+  },
+  "is_actual_tested": true,
+  "template_generated": false,
+  "test_timestamp": "2026-02-11T18:13:45.854861",
+  "test_message_used": "Coordinate gathering feedback from Slack and emails, extract requirements, and generate a specification document"
+}

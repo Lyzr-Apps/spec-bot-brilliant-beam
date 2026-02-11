@@ -1,0 +1,33 @@
+{
+  "agent_name": "Input Collector Agent",
+  "agent_id": "698cc415f78bf83794cbcf0b",
+  "agent_purpose": "Collects messages from Slack and Gmail based on search criteria",
+  "description": "Simple test for Input Collector",
+  "response_schema": {
+    "result": {
+      "collected_messages": [
+        "any"
+      ],
+      "summary": "string",
+      "total_messages_collected": "number"
+    }
+  },
+  "example_response": {
+    "result": {
+      "collected_messages": [],
+      "summary": "No messages could be collected because there are no connected Slack or Gmail accounts. Please ensure that valid accounts are connected to proceed with fetching feedback messages.",
+      "total_messages_collected": 0
+    }
+  },
+  "actual_test_response": {
+    "result": {
+      "collected_messages": [],
+      "summary": "No messages could be collected because there are no connected Slack or Gmail accounts. Please ensure that valid accounts are connected to proceed with fetching feedback messages.",
+      "total_messages_collected": 0
+    }
+  },
+  "is_actual_tested": true,
+  "template_generated": false,
+  "test_timestamp": "2026-02-11T18:14:00.274450",
+  "test_message_used": "Collect messages containing feedback"
+}

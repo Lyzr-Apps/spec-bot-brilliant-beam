@@ -1,0 +1,26 @@
+{
+  "agent_name": "Specification Coordinator",
+  "agent_id": "698cc46117e9bd9a1c8a61b1",
+  "test_message": "Coordinate a feature specification workflow",
+  "expected_purpose": "Manager agent orchestrating specification workflow",
+  "timestamp": "2026-02-11T18:12:17.755605",
+  "is_valid_json": true,
+  "template_generated": true,
+  "validation_errors": [
+    "Template generated after test failure: Attempt 2: Agent response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "data": "Sample Manager agent orchestrating specification workflow response",
+      "details": "Template - actual test failed"
+    },
+    "message": "Template response for Specification Coordinator",
+    "metadata": {
+      "agent_name": "Specification Coordinator",
+      "timestamp": "2024-01-01T00:00:00"
+    }
+  },
+  "raw_response": "{\"status\": \"success\", \"result\": {\"data\": \"Sample Manager agent orchestrating specification workflow response\", \"details\": \"Template - actual test failed\"}, \"message\": \"Template response for Specification Coordinator\", \"metadata\": {\"agent_name\": \"Specification Coordinator\", \"timestamp\": \"2024-01-01T00:00:00\"}}",
+  "test_error": "Attempt 2: Agent response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}

@@ -1,0 +1,54 @@
+{
+  "agent_name": "Document Generator Agent",
+  "agent_id": "698cc44b33990ac9091036af",
+  "agent_purpose": "Transforms structured requirements into formatted specification documents following standard templates ready for development teams",
+  "description": "Response schema for Document Generator Agent - returns structured specification document with sections and metadata",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "data": "string",
+      "details": "string"
+    },
+    "message": "string",
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "data": "Sample Generates specification documents in PDF or DOCX format response",
+      "details": "Template - actual test failed"
+    },
+    "message": "Template response for Document Generator Agent",
+    "metadata": {
+      "agent_name": "Document Generator Agent",
+      "timestamp": "2024-01-01T00:00:00"
+    }
+  },
+  "is_actual_tested": false,
+  "template_generated": true,
+  "capabilities": [
+    "file_output"
+  ],
+  "file_output_formats": [
+    "PDF",
+    "DOCX"
+  ],
+  "test_message_used": "Generate a specification document for a dark mode feature with these requirements: Technical - implement toggle in settings, system-wide theme switching, localStorage persistence. Business metrics - 50% adoption in 3 months, 20% reduction in user eye strain complaints. Design/UX - toggle should be easily discoverable, smooth transition animation, respect system preferences.",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "data": "Sample Generates specification documents in PDF or DOCX format response",
+      "details": "Template - actual test failed"
+    },
+    "message": "Template response for Document Generator Agent",
+    "metadata": {
+      "agent_name": "Document Generator Agent",
+      "timestamp": "2024-01-01T00:00:00"
+    }
+  },
+  "test_timestamp": "2026-02-11T18:14:46.272375",
+  "test_passed": false
+}

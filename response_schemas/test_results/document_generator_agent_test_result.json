@@ -1,0 +1,26 @@
+{
+  "agent_name": "Document Generator Agent",
+  "agent_id": "698cc44b33990ac9091036af",
+  "test_message": "Generate a document with title Feature Specification and body containing technical requirements",
+  "expected_purpose": "Generates specification documents in PDF or DOCX format",
+  "timestamp": "2026-02-11T18:14:46.271748",
+  "is_valid_json": true,
+  "template_generated": true,
+  "validation_errors": [
+    "Template generated after test failure: Attempt 2: Agent response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "data": "Sample Generates specification documents in PDF or DOCX format response",
+      "details": "Template - actual test failed"
+    },
+    "message": "Template response for Document Generator Agent",
+    "metadata": {
+      "agent_name": "Document Generator Agent",
+      "timestamp": "2024-01-01T00:00:00"
+    }
+  },
+  "raw_response": "{\"status\": \"success\", \"result\": {\"data\": \"Sample Generates specification documents in PDF or DOCX format response\", \"details\": \"Template - actual test failed\"}, \"message\": \"Template response for Document Generator Agent\", \"metadata\": {\"agent_name\": \"Document Generator Agent\", \"timestamp\": \"2024-01-01T00:00:00\"}}",
+  "test_error": "Attempt 2: Agent response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}

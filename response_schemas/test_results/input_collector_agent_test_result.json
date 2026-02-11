@@ -1,0 +1,26 @@
+{
+  "agent_name": "Input Collector Agent",
+  "agent_id": "698cc415f78bf83794cbcf0b",
+  "test_message": "List all Slack channels",
+  "expected_purpose": "Collects messages from Slack and Gmail",
+  "timestamp": "2026-02-11T18:11:54.259583",
+  "is_valid_json": true,
+  "template_generated": true,
+  "validation_errors": [
+    "Template generated after test failure: Attempt 2: Agent response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "data": "Sample Collects messages from Slack and Gmail response",
+      "details": "Template - actual test failed"
+    },
+    "message": "Template response for Input Collector Agent",
+    "metadata": {
+      "agent_name": "Input Collector Agent",
+      "timestamp": "2024-01-01T00:00:00"
+    }
+  },
+  "raw_response": "{\"status\": \"success\", \"result\": {\"data\": \"Sample Collects messages from Slack and Gmail response\", \"details\": \"Template - actual test failed\"}, \"message\": \"Template response for Input Collector Agent\", \"metadata\": {\"agent_name\": \"Input Collector Agent\", \"timestamp\": \"2024-01-01T00:00:00\"}}",
+  "test_error": "Attempt 2: Agent response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}

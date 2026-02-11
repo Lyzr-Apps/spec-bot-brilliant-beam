@@ -1,0 +1,119 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Feature Request Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "specification_coordinator",
+        "type": "Agent",
+        "label": "Specification Coordinator Manager",
+        "nodeCategory": "agent",
+        "agent_id": "698cc46117e9bd9a1c8a61b1"
+      },
+      {
+        "id": "input_collector_agent",
+        "type": "Agent",
+        "label": "Input Collector Agent",
+        "nodeCategory": "agent",
+        "agent_id": "698cc415f78bf83794cbcf0b"
+      },
+      {
+        "id": "requirements_extractor_agent",
+        "type": "Agent",
+        "label": "Requirements Extractor Agent",
+        "nodeCategory": "agent",
+        "agent_id": "698cc439fad5cbcae4bce914"
+      },
+      {
+        "id": "document_generator_agent",
+        "type": "Agent",
+        "label": "Document Generator Agent",
+        "nodeCategory": "agent",
+        "agent_id": "698cc44b33990ac9091036af"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Specification Document Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "specification_coordinator"
+      },
+      {
+        "source": "specification_coordinator",
+        "target": "input_collector_agent"
+      },
+      {
+        "source": "specification_coordinator",
+        "target": "requirements_extractor_agent"
+      },
+      {
+        "source": "specification_coordinator",
+        "target": "document_generator_agent"
+      },
+      {
+        "source": "input_collector_agent",
+        "target": "output_node"
+      },
+      {
+        "source": "requirements_extractor_agent",
+        "target": "output_node"
+      },
+      {
+        "source": "document_generator_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "698cc415f78bf83794cbcf0b",
+      "name": "Input Collector Agent",
+      "description": "Fetches and filters messages from Slack channels and Gmail threads containing specified trigger keywords/tags for feature requests",
+      "type": "sub-agent",
+      "tools": ["slack", "gmail"],
+      "provider": "OpenAI",
+      "model": "openai/gpt-4.1"
+    },
+    {
+      "agent_id": "698cc439fad5cbcae4bce914",
+      "name": "Requirements Extractor Agent",
+      "description": "Analyzes collected messages to extract and categorize technical requirements, success metrics/KPIs, and design/UX requirements into structured format",
+      "type": "sub-agent",
+      "tools": [],
+      "provider": "Anthropic",
+      "model": "anthropic/claude-sonnet-4-5"
+    },
+    {
+      "agent_id": "698cc44b33990ac9091036af",
+      "name": "Document Generator Agent",
+      "description": "Transforms structured requirements into formatted specification documents following standard templates ready for development teams",
+      "type": "sub-agent",
+      "tools": [],
+      "capabilities": ["file_output"],
+      "provider": "OpenAI",
+      "model": "openai/gpt-4.1"
+    },
+    {
+      "agent_id": "698cc46117e9bd9a1c8a61b1",
+      "name": "Specification Coordinator",
+      "description": "Orchestrates the specification creation workflow, routes requests to sub-agents, and aggregates extracted requirements into cohesive specification output",
+      "type": "manager",
+      "managed_agents": [
+        "698cc415f78bf83794cbcf0b",
+        "698cc439fad5cbcae4bce914",
+        "698cc44b33990ac9091036af"
+      ],
+      "provider": "OpenAI",
+      "model": "openai/gpt-4.1"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "agent_name": "Requirements Extractor Agent",
+  "agent_id": "698cc439fad5cbcae4bce914",
+  "agent_purpose": "Analyzes messages and extracts categorized requirements",
+  "description": "Test the Requirements Extractor with API specification extraction",
+  "response_schema": {
+    "result": {
+      "technical_requirements": [
+        {
+          "requirement_id": "string",
+          "description": "string",
+          "priority": "string",
+          "dependencies": [
+            "any"
+          ]
+        }
+      ],
+      "business_metrics": [
+        {
+          "metric_name": "string",
+          "description": "string",
+          "target_value": "string"
+        }
+      ],
+      "design_ux_requirements": [
+        {
+          "requirement_id": "string",
+          "description": "string",
+          "user_impact": "string"
+        }
+      ],
+      "summary": "string",
+      "total_requirements": "number"
+    }
+  },
+  "example_response": {
+    "result": {
+      "technical_requirements": [
+        {
+          "requirement_id": "TR-001",
+          "description": "Build an API endpoint for bulk data export functionality",
+          "priority": "high",
+          "dependencies": []
+        },
+        {
+          "requirement_id": "TR-002",
+          "description": "Support CSV format for data export",
+          "priority": "high",
+          "dependencies": [
+            "TR-001"
+          ]
+        },
+        {
+          "requirement_id": "TR-003",
+          "description": "Support JSON format for data export",
+          "priority": "high",
+          "dependencies": [
+            "TR-001"
+          ]
+        },
+        {
+          "requirement_id": "TR-004",
+          "description": "Handle up to 100,000 records efficiently with optimized performance",
+          "priority": "high",
+          "dependencies": [
+            "TR-001"
+          ]
+        },
+        {
+          "requirement_id": "TR-005",
+          "description": "Implement proper error handling mechanisms for failed exports and edge cases",
+          "priority": "high",
+          "dependencies": [
+            "TR-001"
+          ]
+        },
+        {
+          "requirement_id": "TR-006",
+          "description": "Implement rate limiting to prevent API abuse and ensure system stability",
+          "priority": "high",
+          "dependencies": [
+            "TR-001"
+          ]
+        }
+      ],
+      "business_metrics": [
+        {
+          "metric_name": "Export Volume Capacity",
+          "description": "Maximum number of records that can be exported in a single request",
+          "target_value": "100,000 records"
+        },
+        {
+          "metric_name": "Export Success Rate",
+          "description": "Percentage of successful export requests without errors",
+          "target_value": "99%+"
+        },
+        {
+          "metric_name": "API Response Time",
+          "description": "Time taken to process and deliver bulk export requests",
+          "target_value": "Efficient processing within acceptable timeframe for 100k records"
+        }
+      ],
+      "design_ux_requirements": [
+        {
+          "requirement_id": "UX-001",
+          "description": "Provide clear format selection option between CSV and JSON",
+          "user_impact": "Users can choose their preferred data format for downstream processing"
+        },
+        {
+          "requirement_id": "UX-002",
+          "description": "Display meaningful error messages when export fails or limits are exceeded",
+          "user_impact": "Users understand why an export failed and how to resolve the issue"
+        },
+        {
+          "requirement_id": "UX-003",
+          "description": "Communicate rate limiting status to users when limits are reached",
+          "user_impact": "Users are informed about API usage limits and when they can retry"
+        }
+      ],
+      "summary": "The feature request requires building a robust bulk data export API endpoint supporting both CSV and JSON formats. The system must efficiently handle large datasets up to 100,000 records with proper error handling and rate limiting mechanisms to ensure stability and prevent abuse. Key technical priorities include format support, scalability, error management, and rate limiting implementation.",
+      "total_requirements": 9
+    }
+  },
+  "actual_test_response": {
+    "result": {
+      "technical_requirements": [
+        {
+          "requirement_id": "TR-001",
+          "description": "Build an API endpoint for bulk data export functionality",
+          "priority": "high",
+          "dependencies": []
+        },
+        {
+          "requirement_id": "TR-002",
+          "description": "Support CSV format for data export",
+          "priority": "high",
+          "dependencies": [
+            "TR-001"
+          ]
+        },
+        {
+          "requirement_id": "TR-003",
+          "description": "Support JSON format for data export",
+          "priority": "high",
+          "dependencies": [
+            "TR-001"
+          ]
+        },
+        {
+          "requirement_id": "TR-004",
+          "description": "Handle up to 100,000 records efficiently with optimized performance",
+          "priority": "high",
+          "dependencies": [
+            "TR-001"
+          ]
+        },
+        {
+          "requirement_id": "TR-005",
+          "description": "Implement proper error handling mechanisms for failed exports and edge cases",
+          "priority": "high",
+          "dependencies": [
+            "TR-001"
+          ]
+        },
+        {
+          "requirement_id": "TR-006",
+          "description": "Implement rate limiting to prevent API abuse and ensure system stability",
+          "priority": "high",
+          "dependencies": [
+            "TR-001"
+          ]
+        }
+      ],
+      "business_metrics": [
+        {
+          "metric_name": "Export Volume Capacity",
+          "description": "Maximum number of records that can be exported in a single request",
+          "target_value": "100,000 records"
+        },
+        {
+          "metric_name": "Export Success Rate",
+          "description": "Percentage of successful export requests without errors",
+          "target_value": "99%+"
+        },
+        {
+          "metric_name": "API Response Time",
+          "description": "Time taken to process and deliver bulk export requests",
+          "target_value": "Efficient processing within acceptable timeframe for 100k records"
+        }
+      ],
+      "design_ux_requirements": [
+        {
+          "requirement_id": "UX-001",
+          "description": "Provide clear format selection option between CSV and JSON",
+          "user_impact": "Users can choose their preferred data format for downstream processing"
+        },
+        {
+          "requirement_id": "UX-002",
+          "description": "Display meaningful error messages when export fails or limits are exceeded",
+          "user_impact": "Users understand why an export failed and how to resolve the issue"
+        },
+        {
+          "requirement_id": "UX-003",
+          "description": "Communicate rate limiting status to users when limits are reached",
+          "user_impact": "Users are informed about API usage limits and when they can retry"
+        }
+      ],
+      "summary": "The feature request requires building a robust bulk data export API endpoint supporting both CSV and JSON formats. The system must efficiently handle large datasets up to 100,000 records with proper error handling and rate limiting mechanisms to ensure stability and prevent abuse. Key technical priorities include format support, scalability, error management, and rate limiting implementation.",
+      "total_requirements": 9
+    }
+  },
+  "is_actual_tested": true,
+  "template_generated": false,
+  "test_timestamp": "2026-02-11T18:08:57.154382",
+  "test_message_used": "Extract technical, business, and design requirements from: 'Build an API endpoint for bulk data export. Must support CSV and JSON formats. Should handle up to 100k records efficiently. Need proper error handling and rate limiting.'"
+}
